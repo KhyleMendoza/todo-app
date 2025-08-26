@@ -187,7 +187,6 @@ class TodoApp:
 
     def save_tasks(self):
         try:
-            # Save alongside this script in the gui folder
             data_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tasks.json')
             with open(data_file, 'w') as file:
                 json.dump(self.tasks, file, indent=2)
@@ -196,7 +195,6 @@ class TodoApp:
 
     def load_tasks(self):
         try:
-            # Load from the gui folder next to this script
             data_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tasks.json')
             if os.path.exists(data_file):
                 with open(data_file, 'r') as file:
