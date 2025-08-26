@@ -1,2 +1,2 @@
 todo app using tkinter python
-download todoapp.exe to test
+download TodoApp.exe to test
